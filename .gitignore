@@ -1,0 +1,32 @@
+# Byte‑compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+ENV/
+.venv/
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# Test results
+*.log
+coverage/
+*.coverage
+
+# OS / temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Environment files
+.env*
